@@ -1,54 +1,41 @@
 {
     "instance_name": "Rifki-13",
     "routes": [
-        [5, 24, 3, 14, 15, 2, 12],
         [6, 43, 34, 7, 42, 37],
-        [18, 19, 4, 56, 58, 47, 36, 48],
+        [8, 30, 44, 17, 13, 1, 12, 10, 26, 11, 48],
+        [18, 19, 32, 4, 56, 58, 47, 36],
+        [24, 3, 14, 15, 2, 5, 33],
         [29, 25, 27, 40, 59, 51, 31, 46, 9],
-        [38, 8, 44, 17, 13, 1, 32, 10, 26, 11],
         [41, 16, 23, 55, 22, 20, 39, 21, 35, 54],
         [52, 49, 28],
         [57, 53],
-        [60, 50, 45, 30, 33]
+        [60, 50, 45, 38]
     ],
-    "cost": 17840.0,
+    "cost": 17832.0,
     "metadata": {
-        "authors": "Florian Rascoussier (0nyr)",
-        "source": "kayros 0.4.0.dev0 TD-ACO+ILS (seed=456, time_limit=300.0s)",
-        "validated_by": "mamut-routing-lib",
-        "date": "2026-07-08T03:23:00",
-        "route_durations": [2211.0, 1738.0, 2485.0, 2230.0, 2944.0, 3111.0, 1016.0, 743.0, 1362.0],
-        "route_departure_times": [19132.0, 24486.0, 24879.0, 22320.0, 12152.0, 23396.0, 23819.0, 2160.0, 7873.0],
-        "validated_cost": 17840.0,
+        "method": "Hybrid Genetic Search",
+        "submitted_from": "candidate.json",
+        "authors": "Farah Abdallah, Leen Qawas, Bana Mohammad",
+        "validated_cost": 17832.0,
         "validated_num_routes": 9,
         "standard": {
             "profile": "td-binary64-exact-v1",
             "objective": "Duration",
             "num_routes": 9,
-            "routes_sha256": "9b06fe976f1a5b74222c8f56e3a2152d89fd6e444c43aa6229eba818b1ead4c9",
+            "routes_sha256": "9be27646864efe4b35a6195cc7382c8a46f26c8d35bc0760f04881d4da726684",
             "authoritative_cost": {
-                "numerator": "17840",
+                "numerator": "17832",
                 "denominator": "1"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-gmp-compose",
-                "implementation_sha256": "e74c3cf2062d560ef164ff38b83135a20103a15bec639f3abd1d897508ed87c2",
-                "runtime": "CPython 3.12.12",
+                "implementation_sha256": "ee6b97e57926cb2c8149e607b1df0e493410b78b06f25770c305db8b52e37c9f",
+                "runtime": "CPython 3.12.16",
                 "verification_status": "incumbent-verified"
             },
             "route_evaluations": [
-                {
-                    "duration": {
-                        "numerator": "2211",
-                        "denominator": "1"
-                    },
-                    "departure_time": {
-                        "numerator": "19132",
-                        "denominator": "1"
-                    }
-                },
                 {
                     "duration": {
                         "numerator": "1738",
@@ -61,11 +48,31 @@
                 },
                 {
                     "duration": {
-                        "numerator": "2485",
+                        "numerator": "3212",
                         "denominator": "1"
                     },
                     "departure_time": {
-                        "numerator": "24879",
+                        "numerator": "12123",
+                        "denominator": "1"
+                    }
+                },
+                {
+                    "duration": {
+                        "numerator": "2505",
+                        "denominator": "1"
+                    },
+                    "departure_time": {
+                        "numerator": "24480",
+                        "denominator": "1"
+                    }
+                },
+                {
+                    "duration": {
+                        "numerator": "1986",
+                        "denominator": "1"
+                    },
+                    "departure_time": {
+                        "numerator": "19006",
                         "denominator": "1"
                     }
                 },
@@ -76,16 +83,6 @@
                     },
                     "departure_time": {
                         "numerator": "22320",
-                        "denominator": "1"
-                    }
-                },
-                {
-                    "duration": {
-                        "numerator": "2944",
-                        "denominator": "1"
-                    },
-                    "departure_time": {
-                        "numerator": "12152",
                         "denominator": "1"
                     }
                 },
@@ -121,11 +118,11 @@
                 },
                 {
                     "duration": {
-                        "numerator": "1362",
+                        "numerator": "1291",
                         "denominator": "1"
                     },
                     "departure_time": {
-                        "numerator": "7873",
+                        "numerator": "7470",
                         "denominator": "1"
                     }
                 }
@@ -133,7 +130,8 @@
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "30d7fe7922b08c8cf5d30829c10129b679f163225af6c0b833db282ed5af4003"
-        }
+        },
+        "date": "2026-12-01T21:39:07"
     },
     "objective_function": "Duration"
 }
