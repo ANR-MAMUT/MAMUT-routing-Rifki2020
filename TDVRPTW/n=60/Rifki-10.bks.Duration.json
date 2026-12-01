@@ -2,45 +2,37 @@
     "instance_name": "Rifki-10",
     "routes": [
         [4, 57, 21],
-        [9, 6, 55, 7, 43, 27, 8, 23],
-        [36, 20, 60, 38, 47],
+        [8, 23, 2, 38, 40],
+        [13, 34, 29, 42, 15, 55, 46, 35, 1, 25],
+        [24, 19, 58, 28, 45, 59],
         [37, 18],
-        [39, 24, 13, 32, 34, 29, 14, 1, 25, 5],
-        [41, 46, 35, 15, 42, 22, 2, 17, 40],
+        [39, 12, 60, 36, 20, 5],
+        [41, 7, 43, 27, 9, 6, 32, 14, 22, 54, 17, 47],
         [49, 33, 26, 56, 51, 48, 11, 44],
-        [50, 31, 30, 3, 10, 52, 53, 16],
-        [59, 19, 58, 28, 45, 12, 54]
+        [50, 31, 30, 3, 10, 52, 53, 16]
     ],
-    "cost": 20131.0,
+    "cost": 20101.0,
     "metadata": {
-        "method": "Hybrid Genetic Search (reported by contributor)",
-        "route_departure_times": [9485.0, 12132.0, 30617.0, 7920.0, 23819.0, 17275.0, 24314.0, 24589.0, 28080.0],
-        "route_durations": [1436.0, 3077.0, 1919.0, 701.0, 3176.0, 3011.0, 2337.0, 2119.0, 2355.0],
-        "source": "https://github.com/ANR-MAMUT/MAMUT-routing-TDVRPTW-Rifki2020/issues/2",
-        "submitted_solution_sha256": "ac3122515d9951bf47978abbd84bdef18736bccd6c31a1867cc0e39125970cd5",
-        "checker": "mamut-routing-lib 0.12.0",
-        "checker_commit": "3f8d07705d6d00bba1b94180833f82c005c2f5c6",
-        "verification_report": "contributions/2026-11-04-issue-2.json",
-        "checker_contract": "td-fold/2",
+        "method": "Hybrid Genetic Search",
+        "submitted_from": "candidate.json",
         "authors": "Farah Abdallah, Leen Qawas, Bana Mohammad",
-        "validated_cost": 20131.0,
+        "validated_cost": 20101.0,
         "validated_num_routes": 9,
-        "date": "2026-11-04T03:52:07",
         "standard": {
             "profile": "td-binary64-exact-v1",
             "objective": "Duration",
             "num_routes": 9,
-            "routes_sha256": "d1eba091cd3128649145b4f5a858c12edb545ac1f2824b749da9480746f96dbe",
+            "routes_sha256": "c8d27a4235d3085864f53ae3247f47131fef71b28005662d708ad2151c975307",
             "authoritative_cost": {
-                "numerator": "20131",
+                "numerator": "20101",
                 "denominator": "1"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-gmp-compose",
-                "implementation_sha256": "e74c3cf2062d560ef164ff38b83135a20103a15bec639f3abd1d897508ed87c2",
-                "runtime": "CPython 3.12.12",
+                "implementation_sha256": "ee6b97e57926cb2c8149e607b1df0e493410b78b06f25770c305db8b52e37c9f",
+                "runtime": "CPython 3.12.16",
                 "verification_status": "incumbent-verified"
             },
             "route_evaluations": [
@@ -56,21 +48,31 @@
                 },
                 {
                     "duration": {
-                        "numerator": "3077",
+                        "numerator": "1984",
                         "denominator": "1"
                     },
                     "departure_time": {
-                        "numerator": "12132",
+                        "numerator": "18720",
                         "denominator": "1"
                     }
                 },
                 {
                     "duration": {
-                        "numerator": "1919",
+                        "numerator": "4055",
                         "denominator": "1"
                     },
                     "departure_time": {
-                        "numerator": "30617",
+                        "numerator": "17743",
+                        "denominator": "1"
+                    }
+                },
+                {
+                    "duration": {
+                        "numerator": "2173",
+                        "denominator": "1"
+                    },
+                    "departure_time": {
+                        "numerator": "24318",
                         "denominator": "1"
                     }
                 },
@@ -86,21 +88,21 @@
                 },
                 {
                     "duration": {
-                        "numerator": "3176",
+                        "numerator": "2040",
                         "denominator": "1"
                     },
                     "departure_time": {
-                        "numerator": "23819",
+                        "numerator": "28652",
                         "denominator": "1"
                     }
                 },
                 {
                     "duration": {
-                        "numerator": "3011",
+                        "numerator": "3256",
                         "denominator": "1"
                     },
                     "departure_time": {
-                        "numerator": "17275",
+                        "numerator": "11520",
                         "denominator": "1"
                     }
                 },
@@ -123,23 +125,13 @@
                         "numerator": "24589",
                         "denominator": "1"
                     }
-                },
-                {
-                    "duration": {
-                        "numerator": "2355",
-                        "denominator": "1"
-                    },
-                    "departure_time": {
-                        "numerator": "28080",
-                        "denominator": "1"
-                    }
                 }
             ],
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "e764331cb51cb8c569769264538749cc947dafba66693d700bddfc43f708ac06"
         },
-        "validated_by": "mamut-routing-lib"
+        "date": "2026-12-01T21:03:34"
     },
     "objective_function": "Duration"
 }
