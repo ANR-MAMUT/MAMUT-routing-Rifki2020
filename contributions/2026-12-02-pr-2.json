@@ -1,0 +1,228 @@
+{
+  "base_commit": "57045dae51714978e891ea336edb9cf78486fc97",
+  "benchmark_revision": "r1",
+  "candidate": {
+    "authoritative_cost": {
+      "denominator": "1",
+      "numerator": "17832"
+    },
+    "backends_agree": true,
+    "num_routes": 9,
+    "route_evaluations": [
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "24486"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "1738"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "12123"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "3212"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "24480"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "2505"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "19006"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "1986"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "22320"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "2230"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "23396"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "3111"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "23819"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "1016"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "2160"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "743"
+        }
+      },
+      {
+        "departure_time": {
+          "denominator": "1",
+          "numerator": "7470"
+        },
+        "duration": {
+          "denominator": "1",
+          "numerator": "1291"
+        }
+      }
+    ],
+    "routes": [
+      [
+        6,
+        43,
+        34,
+        7,
+        42,
+        37
+      ],
+      [
+        8,
+        30,
+        44,
+        17,
+        13,
+        1,
+        12,
+        10,
+        26,
+        11,
+        48
+      ],
+      [
+        18,
+        19,
+        32,
+        4,
+        56,
+        58,
+        47,
+        36
+      ],
+      [
+        24,
+        3,
+        14,
+        15,
+        2,
+        5,
+        33
+      ],
+      [
+        29,
+        25,
+        27,
+        40,
+        59,
+        51,
+        31,
+        46,
+        9
+      ],
+      [
+        41,
+        16,
+        23,
+        55,
+        22,
+        20,
+        39,
+        21,
+        35,
+        54
+      ],
+      [
+        52,
+        49,
+        28
+      ],
+      [
+        57,
+        53
+      ],
+      [
+        60,
+        50,
+        45,
+        38
+      ]
+    ],
+    "stored_record_matches_recomputation": true
+  },
+  "checker": {
+    "backends": [
+      "native",
+      "python"
+    ],
+    "distribution": "PyPI wheel",
+    "name": "mamut-routing-lib",
+    "version": "0.13.0"
+  },
+  "contributors": "Farah Abdallah, Leen Qawas, Bana Mohammad",
+  "date": "2026-12-02",
+  "global_optimality_claim": false,
+  "improvement": {
+    "denominator": "1",
+    "numerator": "8"
+  },
+  "incumbent_cost": {
+    "denominator": "1",
+    "numerator": "17840"
+  },
+  "incumbent_sha256": "3435141295fd1dda5f9263c693ce1b6c1d996048a241ffbb2be0ff113c5dd159",
+  "instance": "TDVRPTW/n=60/Rifki-13.vrp.json",
+  "instance_sha256": "9e7df519287c1f4e006bbb2e32bff03b861f70d42098494f9a980d2bc642d3ea",
+  "manifest_sha256": "30d7fe7922b08c8cf5d30829c10129b679f163225af6c0b833db282ed5af4003",
+  "merge_commit": "796fe754b1ddcabc3db3cded35251e3a5a3bd5fe",
+  "method": "Hybrid Genetic Search (reported by contributors)",
+  "note": "The pull request was merged as submitted. The stored record was written by the contributors with mamut-routing-lib 0.13.0. The maintainers recomputed it with the native and the Python evaluator of the same release before the merge.",
+  "objective": "Duration",
+  "profile": "td-binary64-exact-v1",
+  "source_pull_request": "https://github.com/ANR-MAMUT/MAMUT-routing-Rifki2020/pull/2",
+  "specification": "mamut-routing/0.1",
+  "stored_file": "TDVRPTW/n=60/Rifki-13.bks.Duration.json",
+  "stored_sha256": "cc325f606808fa7b1944efd1ae9a2b1f535c11bbfc5090e0c30d40192638c88d",
+  "strict_improvement": true,
+  "submitted_commit": "c207aff0630b4ce3c9b8b69c5aa12217254ff342",
+  "tdvrp_replay": {
+    "action": "kept",
+    "existing_cost": {
+      "denominator": "1",
+      "numerator": "17385"
+    },
+    "instance": "TDVRP/n=60/Rifki-13.vrp.json"
+  }
+}
