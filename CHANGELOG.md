@@ -2,6 +2,12 @@
 
 All notable changes to the Rifki2020 family are recorded here, the most recent first. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2026-12-21. Duration optimality proofs
+
+Kayros 2.0.0.dev0 (revision `cb9cdb3`) supplied optimality proofs for 107 Duration records in edition r1 under `td-binary64-exact-v1`. The standalone verifier checked every selected ledger. The 107 records with equal exact cost retain their routes and attribution.
+
+Each record links to a family-relative receipt through `metadata.optimality.evidence`. Verify its SHA-256 digest, download the [ledger archive](https://github.com/ANR-MAMUT/MAMUT-routing-Rifki2020/releases/tag/kayros-2.0.0-proofs) from `archive.url` and check `archive.sha256`. Extract `member`, check its digest against `proof_sha256` and run `kayros_ledger_verify` on that file. The receipt gives both witness digests when the stored and replayed routes differ.
+
 ## 2026-12-02: community contributions on Rifki-10 and Rifki-13
 
 - Accepted 2 contributions of Farah Abdallah, Leen Qawas and Bana Mohammad on TDVRPTW instances at n=60, found with their Hybrid Genetic Search. [Rifki-10](https://github.com/ANR-MAMUT/MAMUT-routing-Rifki2020/pull/1): Duration improves from 20131 to 20101 seconds (30 seconds), with 9 routes. [Rifki-13](https://github.com/ANR-MAMUT/MAMUT-routing-Rifki2020/pull/2): Duration improves from 17840 to 17832 seconds (8 seconds), with 9 routes.
