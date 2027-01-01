@@ -2,6 +2,10 @@
 
 All notable changes to the Rifki2020 family are recorded here, the most recent first. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2027-01-01. ZeeLin Gopt (PR #3)
+
+ZeeLin Gopt reduced the duration of Rifki-13 TDVRPTW from 17,832 to 17,830 seconds with 9 routes. [PR #3](https://github.com/ANR-MAMUT/MAMUT-routing-Rifki2020/pull/3) · [Verification record](contributions/2027-01-01-pr-3.json)
+
 ## 2026-12-21. Duration optimality proofs
 
 Kayros 2.0.0.dev0 (revision `cb9cdb3`) supplied optimality proofs for 107 Duration records in edition r1 under `td-binary64-exact-v1`. The standalone verifier checked every selected ledger. The 107 records with equal exact cost retain their routes and attribution.

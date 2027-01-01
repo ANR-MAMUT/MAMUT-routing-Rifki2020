@@ -1,0 +1,26 @@
+{
+  "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Rifki2020/pull/3",
+  "submitted_at": "2026-12-29T21:17:49Z",
+  "contributor": "ZeeLin Gopt",
+  "previous_commit": "8b015b371a28c9ddb91603b6e02bda6bb46fbdc7",
+  "checker": "mamut-routing-lib 0.13.0",
+  "solutions": [
+    {
+      "path": "TDVRPTW/n=60/Rifki-13.bks.Duration.json",
+      "previous": 17832.0,
+      "accepted": 17830.0,
+      "old_routes": 9,
+      "routes": 9,
+      "unchanged": 4,
+      "previous_authors": "Farah Abdallah, Leen Qawas, Bana Mohammad",
+      "previous_sha256": "cc325f606808fa7b1944efd1ae9a2b1f535c11bbfc5090e0c30d40192638c88d",
+      "accepted_sha256": "3bb1a9ee8c7dde89695b1ae659603d1e8c573ea7394b89d8fb44bdcc341a5677",
+      "manifest_sha256": "30d7fe7922b08c8cf5d30829c10129b679f163225af6c0b833db282ed5af4003"
+    }
+  ],
+  "submission_commit": "23ac3d59fc0823d4110cb9f68137e02c96dcbde3",
+  "backends": [
+    "native",
+    "python"
+  ]
+}
